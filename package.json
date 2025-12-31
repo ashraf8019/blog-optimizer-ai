@@ -1,0 +1,39 @@
+{
+  "name": "beyondchats-blog-scraper",
+  "version": "1.0.0",
+  "description": "Full-stack web scraper for BeyondChats blog articles with Express API and MongoDB",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "scrape": "node src/scraper.js",
+    "test": "node src/test-scraper.js",
+    "test:api": "node src/test-api.js",
+    "optimize": "node src/optimizer/orchestrator.js",
+    "test:search": "node src/optimizer/googleSearchScraper.js",
+    "test:scraper": "node src/optimizer/articleContentScraper.js",
+    "test:llm": "node src/optimizer/llmContentOptimizer.js"
+  },
+  "keywords": [
+    "web-scraper",
+    "puppeteer",
+    "express",
+    "mongodb",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@mozilla/readability": "^0.5.0",
+    "axios": "^1.6.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "jsdom": "^23.0.1",
+    "mongoose": "^8.0.3",
+    "puppeteer": "^21.11.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}

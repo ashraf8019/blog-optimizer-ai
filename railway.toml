@@ -1,0 +1,17 @@
+apiVersion: v1
+metadata:
+  name: beyondchats-api
+spec:
+  provider: railway
+  services:
+    - name: api
+      image: node:18
+      build:
+        command: npm install
+      start:
+        command: npm start
+      env:
+        NODE_ENV: production
+        PORT: 3000
+      ports:
+        - 3000:3000
